@@ -1,0 +1,352 @@
+{
+ "videos": {
+  "zhihu-351151122": {
+   "xiaohongshu.mp4": {
+    "bytes": 18206313,
+    "gitBlob": "157e8f36bd4a64a59f5409ca00d3869026aab4f8",
+    "sha256": "e6034bbfb9ca3dec346d4807093892f1d12c659017dde49f078c49b67788b739"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 73710,
+    "gitBlob": "e3839b24739639dc89847447745140ad726e4bf7",
+    "sha256": "7bf9fa7f6e1bc1bee6cb74ea59255179c52786df2d1ec41a4bb68e8c699e02bb"
+   }
+  },
+  "wechat-2247484389-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 35873452,
+    "gitBlob": "42770b4b77aaa3b3aabc2cd690371453b1881244",
+    "sha256": "0758ed901cd140aeedcaab82b019f5c69b0cc1b1a55a129e284218aa1e867800"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 46376,
+    "gitBlob": "fb3b67296c92c8edd9f85e5a655f88a7d86556db",
+    "sha256": "a9bf044c27161f8114d8ce6fb98b6956d7f3aaca65a067b11f98d80c710309f8"
+   }
+  },
+  "zhihu-378062669": {
+   "xiaohongshu.mp4": {
+    "bytes": 23371767,
+    "gitBlob": "f052f3dfde70eda2c7c20713e956ea1528af7221",
+    "sha256": "f07b5176d3f36df7c43d77c2ddca5df3fd332bac52fd8b71ef54d9f9a76fa8a8"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 74570,
+    "gitBlob": "3a4f5a80694531748db453d2e268dcd342dad73e",
+    "sha256": "eb7b426fc4793258e6bebe6237d13d339578ed818c48721bcef09509a5b9c243"
+   }
+  },
+  "zhihu-53362601": {
+   "xiaohongshu.mp4": {
+    "bytes": 43259869,
+    "gitBlob": "094ec3071d1b2808d7a97c52035563a87a956896",
+    "sha256": "3eae6b41dc9cb186ad5ef22f84d90fd17c7df62a75b10790857b5d980cac05eb"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 63422,
+    "gitBlob": "3123cd0de6fd2cec1bba1e16d969836010a258dd",
+    "sha256": "0fbfa97bcac89ee031cc1971bd7e365c57e109e2cc7b18be83b780bfd4939160"
+   }
+  },
+  "zhihu-55749374": {
+   "xiaohongshu.mp4": {
+    "bytes": 30755255,
+    "gitBlob": "3d679be6cd5de25d3295811a17c8ffafe3d96514",
+    "sha256": "f3c9dcf6f5d2b3d57f91bc7f7a2f8e3908680f3c532fc5936a736fcf20a123a6"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 72686,
+    "gitBlob": "410e219ba4a35a4aeef15babaa1eb92bffcdd77c",
+    "sha256": "c7917217b66adb2e73c376fb6b321f03b101e88a65b2e14607a72b9e8fddd26e"
+   }
+  },
+  "zhihu-55928840": {
+   "xiaohongshu.mp4": {
+    "bytes": 34274773,
+    "gitBlob": "259954b109c94b7a5b84cf960fa4162a361577d3",
+    "sha256": "c2f2eb7faa175708d95901bf57e3fe8154aa86388c135e9c8658640559501552"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 74370,
+    "gitBlob": "5c1d1d82f1c879ff93d56c3f3e82567b876d672d",
+    "sha256": "9147adfa096ad8ef017768206d129ff6ae6daeeec85b9b95794cdb877e17c604"
+   }
+  },
+  "zhihu-53901514": {
+   "xiaohongshu.mp4": {
+    "bytes": 37621208,
+    "gitBlob": "6cf3355f4292e4d783f54395dae67891d12a0ca9",
+    "sha256": "872b75f06805d0b1a54f7e29c5b49ad323de1e5ba46b961e9791a87fbb8ce311"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 52946,
+    "gitBlob": "ec245b78c69496a9b36e9daa911c54ae713c3ab7",
+    "sha256": "92a419963166ae2b3769992fbe3b6b11e076c5d3b775012c748aa695e29709bc"
+   }
+  },
+  "zhihu-54590443": {
+   "xiaohongshu.mp4": {
+    "bytes": 37917473,
+    "gitBlob": "2ad7ebc1f4c343c87d20e437f1a0a8aff318ca6b",
+    "sha256": "86eba8e14412393028ab376be025b299110b01af34ab7559924dabff70f93816"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 74618,
+    "gitBlob": "afdb1f81d26910c743879b85debf0c7dcafeffef",
+    "sha256": "ba18ea281d4e8014e4030e3ed57cf45027382d9893d1e959d9e69bcbe197a91b"
+   }
+  },
+  "zhihu-73752304": {
+   "xiaohongshu.mp4": {
+    "bytes": 29535252,
+    "gitBlob": "27537ce2df2857966a4a2aa882a7365af25fa634",
+    "sha256": "fcb26a27143a35539f1b61d1d9981c6ae02b11eacebd42ffdd7af225a4e4a42c"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 47314,
+    "gitBlob": "548b68c335769c4d1744aadae1813960af1bf6d5",
+    "sha256": "72f81f7959cde91939f9785fa2ef12d83c012f7bad4aad0fc456916049667657"
+   }
+  },
+  "zhihu-92061049": {
+   "xiaohongshu.mp4": {
+    "bytes": 27822191,
+    "gitBlob": "4843db92817edb656e7da1b1c4cbda88baff3a37",
+    "sha256": "b4e46b2cb3db4d27a4ca7b010e64d91d04d05683875bfd5ca48845fc0c12407c"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 63990,
+    "gitBlob": "d231f9d587ed014ba7756d1e4ca5c57b6e4d6dbf",
+    "sha256": "eb046b84e1c16f8a18aa7bf885133d3cef315ece55a14868b583fa604c31b521"
+   }
+  },
+  "zhihu-108730132": {
+   "xiaohongshu.mp4": {
+    "bytes": 36238620,
+    "gitBlob": "4e8859a6cec073a9364a89254bb91f92f4d7d47d",
+    "sha256": "d3649cd598877ce528c41e90c88483766007aa79026321994fafb8554d6679f3"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 51350,
+    "gitBlob": "ab240a13bb280aeb374900a8a982ae3c275fdfb8",
+    "sha256": "48ef978a982cf4e7832fbea677d0e4ef178e97e2e6caade50a346a6825805edd"
+   }
+  },
+  "zhihu-526747414": {
+   "xiaohongshu.mp4": {
+    "bytes": 46051067,
+    "gitBlob": "828a6a4dce25f8af1136811a1138282ad130f1f2",
+    "sha256": "90f7a23ab6dacb8f5c6a638adc70b8918d6c6d8502a06e49aab0460af6a1ed8e"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 60400,
+    "gitBlob": "7a26a5b94312b3a6dd88d238e8ab20db7c96c225",
+    "sha256": "2cfc5af412c31d3d956ee624dda98314f9419f40e0309a797505b22c865d27d8"
+   }
+  },
+  "zhihu-193616153": {
+   "xiaohongshu.mp4": {
+    "bytes": 35590286,
+    "gitBlob": "e6019a605595ea0ad40b90b7199991730ddb3b30",
+    "sha256": "3329347f863b39ddab0881817b520dc0e8ec1877909d204d0b8ae14ca7ab4f12"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 68538,
+    "gitBlob": "238789284f4e5320b3a7256d2035f1315df61708",
+    "sha256": "09eacd0ec841f26914ae178a8e4688209eae6afbf8a85485cbfdf5d47d9c14eb"
+   }
+  },
+  "zhihu-386207211": {
+   "xiaohongshu.mp4": {
+    "bytes": 32892466,
+    "gitBlob": "38f820a9e771a63b1695727be934bfee27c00cc3",
+    "sha256": "bd926eb24f41732802bbdd19f91298a06dee3054459b17772486da4fa6289465"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 64530,
+    "gitBlob": "b0e08969c305cab1ecb3b8294e88c603f007863b",
+    "sha256": "fddf6d35400e7d18cab948c175a710ebac7d139488330a2ef8ac7e95a843001c"
+   }
+  },
+  "zhihu-433270792": {
+   "xiaohongshu.mp4": {
+    "bytes": 22439681,
+    "gitBlob": "4b37312b75ead75224100e3584bc0621eb1f9d63",
+    "sha256": "dfb7b9579415812bd19366a361e9c54afbf4a95ea3b2ca5d19e55706b95febb8"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 62392,
+    "gitBlob": "d387f3c62de25be832e2b1d745393c7378062955",
+    "sha256": "120b125529522785688b0d697207f76c524d234ddacb3191f383babbce06a955"
+   }
+  },
+  "wechat-2247486940-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 9515506,
+    "gitBlob": "bf6f2681ed7bd6a77a2a5d238d4f2afcaa4ed3df",
+    "sha256": "cad55c9573262512311134edecdc775c957f016f1fad5a0cf1db552693eb54b5"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 70748,
+    "gitBlob": "87196ac261b7e7e1395160075021568afa56e795",
+    "sha256": "8158235b3c9a7a592e8808ac14a5bfb998dd7775383762c5f52b10609b78fa3f"
+   }
+  },
+  "zhihu-103490549": {
+   "xiaohongshu.mp4": {
+    "bytes": 11825758,
+    "gitBlob": "87686a81fb664d7ab1d019407a90612929deffe4",
+    "sha256": "cb1e2caad7e557139abf8689e36f61e8d68c984675dd2598ace3354a77c9d641"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 72044,
+    "gitBlob": "ad5ea82893cdd50c6b7d3bfabbd7774c57502cc6",
+    "sha256": "6cf9e1949143f469e16eeddf5bfe8c0cafa14889dcd4c074e3660be49d9df254"
+   }
+  },
+  "zhihu-258608732": {
+   "xiaohongshu.mp4": {
+    "bytes": 26008919,
+    "gitBlob": "78b717e19d7e57b85e3e6c1f5f20dfe3aa72aa41",
+    "sha256": "37387f7194e2fa768ec502005e0fae46baf21533fae5ffdba4c6a3e0e62c06f1"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 51758,
+    "gitBlob": "96ced67d4131ba8a46f94412c21450c53385328a",
+    "sha256": "a47a816445a95d292d414f9a3497a732cf27b668d58fa70a9c62c404bde670b9"
+   }
+  },
+  "zhihu-89396139": {
+   "xiaohongshu.mp4": {
+    "bytes": 9136547,
+    "gitBlob": "81cc2efac131739e6323219b0eb004bb358cbddc",
+    "sha256": "a3be663404c699fe52e12a91308bc554f88c441e696d1ccf1a24ce595f5526a4"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 74164,
+    "gitBlob": "c9ab41430a323e6110858e63f9f4b824c232b09a",
+    "sha256": "dcde2814b22446875120965353f083c6a26bc644ab524543a02af8cba0f6f187"
+   }
+  },
+  "zhihu-98799308": {
+   "xiaohongshu.mp4": {
+    "bytes": 36023941,
+    "gitBlob": "0fa8ef574b202304149d78bb900aab8216a960b7",
+    "sha256": "842e240e93e5d90d96f2b03217c838460f07afd746ccb066d900ebf8fe550223"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 50846,
+    "gitBlob": "f55d39fe34d56de23a51961ad4b031f09883b3b0",
+    "sha256": "29ce383b1394c361351cb87a82687579770bf06b4227a1ce169b8027f3615b27"
+   }
+  },
+  "wechat-2247484087-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 23795764,
+    "gitBlob": "4af922582cac33a61126a12a8edc4330fa0e871b",
+    "sha256": "36ffd561058a88d3c6a0489459276152c802d0b4be134ae879a22149e36f499f"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 55852,
+    "gitBlob": "81c645ee0f11e31b3c679ed860925342966cc6b6",
+    "sha256": "ba96c595621ba665407d99d59b6c29dac80b3dbf714b6f63921664113f9fdd68"
+   }
+  },
+  "wechat-2247487000-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 21191536,
+    "gitBlob": "c15b5d28afcdabae4775f7c82e18543a6fbc2968",
+    "sha256": "fc1ed3046b0ae06a446db82b0b91f7c7fa042408970702f7e4f30fee30c9f9c9"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 59610,
+    "gitBlob": "3ec355630d8a3456bdc846d50d974e6348177513",
+    "sha256": "cfeabedd8e7b26562b0e911ddb85135d4cf1f2bc4b07e31cc67ce5457b895871"
+   }
+  },
+  "zhihu-17804559101": {
+   "xiaohongshu.mp4": {
+    "bytes": 13580763,
+    "gitBlob": "01dcbb370199dfa1ae354c53c78880982c454162",
+    "sha256": "864899c22264455c0aa3ea553f4347f6c2e1dddfcd95bac7de9ce883ffc7ec55"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 62702,
+    "gitBlob": "dc9e09a9f44133185b127eb63edf8c338dab804d",
+    "sha256": "3f9e18885f132677d6025ce8169b8b12c385bb37c017249d784b525497330432"
+   }
+  },
+  "wechat-2247486894-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 20625767,
+    "gitBlob": "5efaf4dc2c611183c59fbfdcd7658d29b2e72a11",
+    "sha256": "6b54178c8694ce38bfc704054d62905399b8e078dacac75025a063b725436fd2"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 54264,
+    "gitBlob": "98aa2b6fe884b6bb812b25c937fbf4e1e0a52e32",
+    "sha256": "367d9672fe228bee69f0677223ea6f016e8cca1889588f3abd619ba55dbbc0a6"
+   }
+  },
+  "zhihu-2108350297663856881": {
+   "xiaohongshu.mp4": {
+    "bytes": 24380843,
+    "gitBlob": "c93bd9202d7863a477cd5dfc96ea6290d9fd9322",
+    "sha256": "d045da461eadd40ae1f1ee18f9d2615590143db4daf1f4a6e349995375a9dfec"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 61076,
+    "gitBlob": "eb383d974b7afc3748424ea9dd95defb4534b9b8",
+    "sha256": "706f426ae233e86f7060fc130db7d20cd97617dcdaabc365c804308ac28d8842"
+   }
+  },
+  "zhihu-114039492": {
+   "xiaohongshu.mp4": {
+    "bytes": 33911474,
+    "gitBlob": "3c85c620f09b1ad811cc3d3738d38be43a022544",
+    "sha256": "ff65ff00f7cf29f26f5e001ffc4331c50e8d58370d3db816b0f62ee46bfceddd"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 52964,
+    "gitBlob": "474f9ebb756a74aa64cc18e47223ccb31a2fdda9",
+    "sha256": "dc5fae06ac27a65d8445e74c51c93a7239d5a2f898286e45b6b3bd2b8c4f7871"
+   }
+  },
+  "zhihu-25649483005": {
+   "xiaohongshu.mp4": {
+    "bytes": 8462825,
+    "gitBlob": "56f11d8ce3e60e3dbe98a539ba91413ce2420f22",
+    "sha256": "bec20dd05f5561252486f2842918c974a6d9b918b00ac9a63d3015f40602582b"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 66468,
+    "gitBlob": "2ff8b93c2988c3ed162f1431cb1ce2484ed7a952",
+    "sha256": "16578fb05971e78b9dc3ba1ff5ec12b41fff384a230c0da185ae35e4871d5fc4"
+   }
+  },
+  "zhihu-135074967": {
+   "xiaohongshu.mp4": {
+    "bytes": 27918178,
+    "gitBlob": "71a4eaba7f211f7e942da3474395a0a4da43681e",
+    "sha256": "2b624f59648e0c4ae3b761c59907c3702946a8702dc4c35e669235272ab5b6e2"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 43958,
+    "gitBlob": "e5fab3aceda1d40d840defe7c5bb8fee8f7995f2",
+    "sha256": "d7f4925ecf6151e215e6f995e087fc44744e89702b03bf15f980937700770931"
+   }
+  },
+  "wechat-2247483919-1": {
+   "xiaohongshu.mp4": {
+    "bytes": 17353834,
+    "gitBlob": "dee025a280ec88b8830c8f5c52bfa4d896308147",
+    "sha256": "9d3cbf9c63ec4ae3e9c589133d2ec4953381437341d28076c68ce792013f6425"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 55240,
+    "gitBlob": "ea55f616ad9960fe3729e032557385b34336a2db",
+    "sha256": "4ca995b50a7778f2d290bca09eff30e988369741b85eb543bb8e9c6545166f43"
+   }
+  }
+ }
+}
